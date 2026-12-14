@@ -1,0 +1,166 @@
+@import "tailwindcss";
+
+:root {
+  --color-jet-black: #0a0a0a;
+  --color-cerulean: #007ba7;
+  --color-neon-rose: #ff2d95;
+  --color-electric-blue: #00bfff;
+  --color-crisp-white: #f5f5f5;
+  --font-display: 'Cairo', system-ui, -apple-system, sans-serif;
+  --font-body: 'Tajawal', 'Cairo', system-ui, -apple-system, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-body);
+    background-color: var(--color-jet-black);
+    color: var(--color-crisp-white);
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+  }
+
+  body {
+    background-color: var(--color-jet-black);
+    color: var(--color-crisp-white);
+    overflow-x: hidden;
+    min-height: 100dvh;
+    line-height: 1.7;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  .font-mono-tech {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Glassmorphism & Cyberpunk Neon Surfaces */
+.glass-panel {
+  background: linear-gradient(145deg, rgba(20, 24, 34, 0.78), rgba(10, 12, 18, 0.88));
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(0, 191, 255, 0.18);
+  box-shadow: 0 12px 32px -12px rgba(0, 0, 0, 0.75);
+}
+
+.glass-panel-rose {
+  background: linear-gradient(145deg, rgba(28, 16, 26, 0.78), rgba(12, 10, 16, 0.88));
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 45, 149, 0.25);
+  box-shadow: 0 12px 32px -12px rgba(0, 0, 0, 0.75);
+}
+
+.neon-glow-blue {
+  box-shadow: 0 0 22px rgba(0, 191, 255, 0.28), inset 0 0 12px rgba(0, 123, 167, 0.14);
+}
+
+.neon-glow-rose {
+  box-shadow: 0 0 24px rgba(255, 45, 149, 0.35), inset 0 0 12px rgba(255, 45, 149, 0.14);
+}
+
+.cyber-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(0, 191, 255, 0.055) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 191, 255, 0.055) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+
+/* Lightweight Compositor-Only Animations */
+@keyframes page-enter {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes gentle-shake {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-6px); }
+  40% { transform: translateX(6px); }
+  60% { transform: translateX(-4px); }
+  80% { transform: translateX(4px); }
+}
+
+@keyframes celebrate-pop {
+  0% { transform: scale(0.95); opacity: 0.7; }
+  50% { transform: scale(1.03); opacity: 1; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+@keyframes ripple-expand {
+  from {
+    transform: scale(0);
+    opacity: 0.55;
+  }
+  to {
+    transform: scale(3.2);
+    opacity: 0;
+  }
+}
+
+@keyframes ambient-float {
+  0%, 100% { transform: translateY(0px) scale(1); }
+  50% { transform: translateY(-10px) scale(1.03); }
+}
+
+@keyframes pulse-halo {
+  0%, 100% { opacity: 0.35; transform: scale(1); }
+  50% { opacity: 0.65; transform: scale(1.06); }
+}
+
+@keyframes pulse-flow-rtl {
+  0% { transform: translateX(10px); opacity: 0.25; }
+  50% { transform: translateX(0px); opacity: 1; }
+  100% { transform: translateX(-10px); opacity: 0.25; }
+}
+
+.animate-page-enter {
+  animation: page-enter 0.32s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-shake {
+  animation: gentle-shake 0.38s cubic-bezier(0.36, 0.07, 0.19, 0.97) both;
+}
+
+.animate-celebrate {
+  animation: celebrate-pop 0.38s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-ambient-float {
+  animation: ambient-float 6s ease-in-out infinite;
+}
+
+.animate-pulse-halo {
+  animation: pulse-halo 4s ease-in-out infinite;
+}
+
+.animate-flow-rtl {
+  animation: pulse-flow-rtl 1.6s ease-in-out infinite;
+}
+
+.ripple-circle {
+  position: absolute;
+  border-radius: 9999px;
+  pointer-events: none;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.55) 0%, rgba(0, 191, 255, 0.25) 70%, transparent 100%);
+  animation: ripple-expand 0.55s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

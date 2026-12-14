@@ -1,11 +1,96 @@
-<div align="center">
+# تطور تكنولوجيا المعلومات والتحول الاجتماعي
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+منصة تعليمية عربية تفاعلية تستعرض مراحل تطور تكنولوجيا المعلومات، قانون مور، طاقة الخوادم ومراكز البيانات، مع اختبار تفاعلي وتحدٍ نهائي لتقييم الفهم.
 
-  <h1>Built with AI Studio</h2>
+**DESIGNED & DEVELOPED BY**
+- **Ahmed Mohsen Ismail Mohamed**
+- **Ahmed Ayman Fathy Zarzour**
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+---
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## الصفحات الخمس والمسارات (Routes)
 
-</div>
+1. **`/` — صفحة البداية**: شاشة ترحيبية تفاعلية مع خلفية جزيئات خفيفة وأسماء المطورين وزر البدء.
+2. **`/evolution` — رحلة تطور تكنولوجيا المعلومات**: خط زمني تفاعلي يغطي 5 مراحل تاريخية (من ENIAC إلى الحوسبة السحابية والذكاء الاصطناعي) بالإضافة إلى التحولات الاجتماعية الخمسة.
+3. **`/moores-law` — قانون مور وطاقة الخوادم**:
+   - **القسم الأول**: شرح قانون مور والترانزستور ومحاكاة تفاعلية لتضاعف الترانزستورات (قيم افتراضية تعليمية 2020–2026) وتحديات التصغير.
+   - **القسم الثاني**: إثراء تعليمي حول طاقة الخوادم ومراكز البيانات ومسار الطاقة التفاعلي (`الكهرباء ← الخوادم ← أنظمة التبريد ← خدمات الإنترنت`).
+4. **`/quiz` — اختبر فهمك**: اختبار سريع من 3 أسئلة مع تغذية راجعة فورية وشريط تقدم.
+5. **`/challenge` — التحدي النهائي**: 3 أسئلة شاملة مع حساب النتيجة النهائية وبطاقة تقييم متحركة.
+
+---
+
+## 1. تثبيت الاعتماديات (Install Dependencies)
+
+تأكد من تثبيت **Node.js (v18+)** ثم نفّذ الأمر التالي داخل مجلد المشروع:
+
+```bash
+npm install
+```
+
+---
+
+## 2. تشغيل المشروع محلياً (Run Locally)
+
+لتشغيل خادم التطوير المحلي:
+
+```bash
+npm run dev
+```
+
+سيعمل التطبيق على الرابط `http://localhost:3000`.
+
+---
+
+## 3. بناء نسخة الإنتاج (Build Production Version)
+
+لإنتاج ملفات البناء النهائية داخل مجلد `dist/`:
+
+```bash
+npm run build
+```
+
+يمكنك معاينة نسخة الإنتاج محلياً عبر:
+
+```bash
+npm run preview
+```
+
+---
+
+## 4. رفع المشروع إلى GitHub (Upload to GitHub)
+
+1. أنشئ مستودعاً جديداً (New Repository) على حسابك في GitHub.
+2. افتح الطرفية (Terminal) داخل مجلد المشروع ونفّذ الأوامر التالية:
+
+```bash
+git init
+git add .
+git commit -m "Initial commit: Arabic IT Evolution educational platform"
+git branch -M main
+git remote add origin https://github.com/<USERNAME>/<REPO_NAME>.git
+git push -u origin main
+```
+
+---
+
+## 5. النشر على Vercel (Deploy on Vercel)
+
+1. سجّل الدخول إلى [Vercel](https://vercel.com) باستخدام حساب GitHub.
+2. اضغط على **Add New... → Project**.
+3. اختر مستودع المشروع من GitHub واضغط **Import**.
+4. تأكد من الإعدادات الافتراضية لـ Vite:
+   - **Framework Preset**: `Vite`
+   - **Build Command**: `npm run build`
+   - **Output Directory**: `dist`
+5. اضغط **Deploy**.
+6. الملف `vercel.json` مرفق بالفعل لضمان عمل الروابط المباشرة وإعادة تحميل أي صفحة من الصفحات الخمس دون خطأ 404.
+
+---
+
+## 6. ربط نطاق مخصص (Connect a Custom Domain)
+
+1. من لوحة تحكم مشروعك على Vercel، انتقل إلى **Settings → Domains**.
+2. أدخل اسم النطاق الخاص بك (مثل `example.com`) واضغط **Add**.
+3. اتبع تعليمات Vercel لإضافة سجلات **DNS** لدى مزود النطاق (عادةً سجل `A` يشير إلى `76.76.21.21` وسجل `CNAME` لـ `www` يشير إلى `cname.vercel-dns.com`).
+4. بعد التحقق من السجلات، سيتم تفعيل شهادة SSL (HTTPS) تلقائياً.

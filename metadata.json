@@ -1,0 +1,6 @@
+{
+  "name": "تطور تكنولوجيا المعلومات والتحول الاجتماعي",
+  "description": "منصة تعليمية تفاعلية حديثة تستعرض تطور تكنولوجيا المعلومات، قانون مور، طاقة الخوادم، والتحول الاجتماعي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
