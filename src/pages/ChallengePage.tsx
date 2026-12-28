@@ -147,9 +147,11 @@ export function ChallengePage() {
           </div>
 
           {/* Subtle Developer Sign-off */}
-          <div className="pt-4 border-t border-white/10 text-xs text-[#F5F5F5]/55" dir="ltr">
-            <span className="font-mono-tech">
-              {DEVELOPERS[0]} · {DEVELOPERS[1]}
+          <div className="pt-4 border-t border-white/10 text-xs font-semibold" dir="ltr">
+            <span className="font-mono-tech inline-flex flex-wrap items-center justify-center gap-x-2.5 gap-y-1">
+              <span className="dev-name-aurora">{DEVELOPERS[0]}</span>
+              <span className="text-[#F5F5F5]/40" aria-hidden="true">·</span>
+              <span className="dev-name-aurora-alt">{DEVELOPERS[1]}</span>
             </span>
           </div>
         </div>

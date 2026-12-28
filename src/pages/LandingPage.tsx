@@ -88,16 +88,16 @@ export function LandingPage() {
 
           {/* Integrated Developer Credits Plaque */}
           <div
-            className="glass-panel rounded-2xl px-5 py-5 sm:px-8 sm:py-6 max-w-xl mx-auto border border-[#00BFFF]/30 neon-glow-blue mb-12"
+            className="dev-plaque rounded-2xl px-5 py-5 sm:px-8 sm:py-6 max-w-xl mx-auto mb-12"
             dir="ltr"
           >
-            <p className="font-mono-tech text-[11px] sm:text-xs tracking-[0.22em] text-[#FF2D95] font-semibold mb-3">
+            <p className="font-mono-tech text-[11px] sm:text-xs tracking-[0.22em] text-[#F5F5F5]/75 font-semibold mb-3">
               {LANDING_CONTENT.creditsLabel}
             </p>
-            <div className="h-px w-24 mx-auto bg-gradient-to-r from-transparent via-[#00BFFF]/70 to-transparent mb-3" />
-            <div className="flex flex-col gap-1.5 font-mono-tech text-sm sm:text-base font-semibold text-[#F5F5F5]">
-              <span>{DEVELOPERS[0]}</span>
-              <span>{DEVELOPERS[1]}</span>
+            <div className="dev-divider-flow h-px w-36 mx-auto mb-3.5" />
+            <div className="flex flex-col items-center gap-2 font-mono-tech text-sm sm:text-lg font-bold tracking-wide">
+              <span className="dev-name-aurora">{DEVELOPERS[0]}</span>
+              <span className="dev-name-aurora-alt">{DEVELOPERS[1]}</span>
             </div>
           </div>
         </div>

@@ -99,10 +99,10 @@ export function Layout({ children }: LayoutProps) {
         <footer className="relative z-10 border-t border-white/10 bg-[#0A0A0A]/80 py-6 px-4 mb-16 md:mb-0">
           <div className="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-[#F5F5F5]/65">
             <span>تطور تكنولوجيا المعلومات والتحول الاجتماعي</span>
-            <div className="flex flex-wrap items-center justify-center gap-x-3 gap-y-1 font-mono-tech text-[11px] text-[#00BFFF]/85" dir="ltr">
-              <span>{DEVELOPERS[0]}</span>
-              <span aria-hidden="true">·</span>
-              <span>{DEVELOPERS[1]}</span>
+            <div className="flex flex-wrap items-center justify-center gap-x-3 gap-y-1 font-mono-tech text-[11px] sm:text-xs font-semibold" dir="ltr">
+              <span className="dev-name-aurora">{DEVELOPERS[0]}</span>
+              <span className="text-[#F5F5F5]/40" aria-hidden="true">·</span>
+              <span className="dev-name-aurora-alt">{DEVELOPERS[1]}</span>
             </div>
           </div>
         </footer>
